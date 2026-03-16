@@ -7,6 +7,8 @@ import sys
 from subprocess import call
 
 
+import utils.transport
+import utils.session
 def main():
     # Change to the directory where the script is located,
     # so that the script can be run from any location.
